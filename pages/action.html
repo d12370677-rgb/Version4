@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>心緒之間 Between Feelings</title>
+  <link rel="stylesheet" href="../css/base.css" />
+  <link rel="stylesheet" href="../css/pages.css" />
+</head>
+<body>
+  <main class="scene" aria-label="動作區">
+    <section class="panel" id="actionPanel">
+      <h1 class="head">動作區</h1>
+      <p class="sub">點一下，再點一下。你不需要理由。</p>
+
+      <div id="actionBlock">
+        <div class="btnCol">
+          <div id="containerBox" class="containerBox" role="button" aria-label="點擊容器">
+            <div class="label">一直點它，直到它消失</div>
+          </div>
+        </div>
+
+        <div style="height:16px"></div>
+
+        <div class="btnCol">
+          <button class="btn" id="backBtn" type="button">回到入口</button>
+        </div>
+      </div>
+
+      <div id="resultBlock" class="hidden">
+        <div class="result" id="resultText"></div>
+        <div style="height:16px"></div>
+        <div class="btnCol hidden" id="afterBtns">
+          <button class="btn" id="againBtn" type="button">再一次</button>
+          <button class="btn" id="doneBtn" type="button">這樣就好</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="../js/action.js"></script>
+</body>
+</html>

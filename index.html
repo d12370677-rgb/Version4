@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>心緒之間 Between Feelings</title>
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/parallax.css" />
+</head>
+<body>
+<section id="corridor" aria-label="入口視差長廊">
+  <div class="c-stage">
+    <div class="layer layer--back" aria-hidden="true"></div>
+    <div class="layer layer--inside" aria-hidden="true"></div>
+    <img id="midDoor" class="layer layer--mid" src="assets/door_closed.png" alt="" />
+    <div class="layer layer--front" aria-hidden="true"></div>
+    <div class="layer layer--vignette" aria-hidden="true"></div>
+</div>
+
+    <div class="c-ui">
+      
+      <div class="copy copy--inside" aria-hidden="true">
+        <h1>心緒之間</h1>
+        <h2>Between Feelings</h2>
+        <p>你可以隨時進入<br>也可以隨時離開</p>
+      </div>
+
+      <div class="actions" aria-label="入口選擇">
+        <button id="btnWrite" class="action" type="button">書寫區</button>
+        <button id="btnAction" class="action" type="button">動作區</button>
+      </div>
+    </div>
+
+    <div class="hint" aria-hidden="true">
+      <div class="mouse"></div>
+      <div>滾動 / 滑動 </div>
+    </div>
+  </div>
+</section>
+
+<script src="js/parallax.js"></script>
+<script src="js/router.js"></script>
+</body>
+</html>

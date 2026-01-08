@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>心緒之間 Between Feelings</title>
+  <link rel="stylesheet" href="../css/base.css" />
+  <link rel="stylesheet" href="../css/pages.css" />
+</head>
+<body>
+  <main class="scene" aria-label="書寫區">
+    <!-- 主書寫面板 -->
+    <section class="panel" id="writePanel">
+      <h1 class="head">寫下來</h1>
+      <p class="sub">不用整理，寫多寫少都可以。</p>
+
+      <div id="formBlock">
+        <textarea id="textInput" placeholder="在這裡寫下來……（不會被保存）" aria-label="輸入內容"></textarea>
+
+        <div style="height:14px"></div>
+
+        <div class="btnRow">
+          <button class="btn btnGhost" id="backBtn" type="button">返回</button>
+          <button class="btn" id="submitBtn" type="button">送出</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 送出後的選擇面板（先隱藏） -->
+    <section class="panel hidden" id="writeEndPanel" aria-label="送出後選擇">
+      <h1 class="head"> </h1>
+      <p class="sub"> </p>
+
+      <div class="btnCol" id="afterBtns">
+        <button class="btn" id="againBtn" type="button">再一次</button>
+        <button class="btn" id="doneBtn" type="button">這樣就好</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="../js/write.js"></script>
+</body>
+</html>

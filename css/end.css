@@ -1,0 +1,18 @@
+/* end.css：關門結束畫面（固定視窗、不捲動） */
+.end{
+  position:fixed; inset:0; width:100vw; height:100vh;
+  overflow:hidden;
+  background:#05070f url("../assets/bg_corridor.png") center/cover no-repeat;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  isolation:isolate;
+}
+.end::before{
+  content:"";
+  position:absolute; inset:0;
+  background: radial-gradient(900px 560px at 50% 58%, rgba(0,0,0,0) 30%, rgba(0,0,0,.70) 92%);
+  z-index:1;
+}
+.end.closing .end.closing 
+.end.closing 

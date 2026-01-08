@@ -1,0 +1,88 @@
+html,body{ width:100%; height:100%; margin:0; overflow:hidden; background:#000; font-family: system-ui, -apple-system, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif; }
+*{ box-sizing:border-box; }
+
+.stage{
+  position:fixed; inset:0;
+  background: #05070f url("../assets/entry_bg_corridor.png") center/cover no-repeat;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  isolation:isolate;
+}
+
+.vignette{
+  position:absolute; inset:0;
+  background: radial-gradient(980px 620px at 50% 56%, rgba(0,0,0,0) 30%, rgba(0,0,0,.72) 92%);
+  z-index:1;
+}
+
+.titleWrap{
+  position:absolute;
+  top: 10vh;
+  left:50%;
+  transform: translateX(-50%);
+  text-align:center;
+  z-index:2;
+  color: rgba(255,255,255,.92);
+  text-shadow: 0 12px 32px rgba(0,0,0,.6);
+  letter-spacing:.18em;
+  pointer-events:none;
+}
+.titleWrap .title{ font-size: 28px; font-weight: 650; }
+.titleWrap .sub{ margin-top:10px; font-size: 12px; opacity:.78; letter-spacing:.1em; }
+
+.door{
+  position:relative;
+  z-index:3;
+  width:min(170px, 26vw);
+  aspect-ratio: 179 / 203;
+  border:0;
+  padding:0;
+  background: transparent;
+  cursor: pointer;
+  display:block;
+  outline: none;
+}
+.door:focus-visible{
+  outline: 2px solid rgba(255,255,255,.65);
+  outline-offset: 6px;
+  border-radius: 14px;
+}
+
+.doorImg{
+  position:absolute; inset:0;
+  width:100%; height:100%;
+  object-fit:contain;
+  filter: drop-shadow(0 22px 55px rgba(0,0,0,.6));
+  transition: opacity .18s ease, transform .18s ease, filter .18s ease;
+  will-change: opacity, transform;
+}
+.doorImg.open{ opacity:0; transform: scale(1.0); }
+.doorImg.closed{ opacity:1; transform: scale(1.0); }
+
+.door:hover .doorImg.open,
+.door[data-open="1"] .doorImg.open{ opacity:1; }
+.door:hover .doorImg.closed,
+.door[data-open="1"] .doorImg.closed{ opacity:0; }
+
+.door:hover .doorImg.open{ filter: drop-shadow(0 26px 65px rgba(0,0,0,.65)); }
+
+.doorHint{
+  position:absolute;
+  left:50%;
+  top: calc(100% + 14px);
+  transform: translateX(-50%);
+  font-size: 12px;
+  color: rgba(255,255,255,.82);
+  letter-spacing: .08em;
+  text-shadow: 0 12px 30px rgba(0,0,0,.6);
+  white-space: nowrap;
+  opacity:.0;
+  transition: opacity .18s ease;
+}
+.door:hover .doorHint,
+.door:focus-visible .doorHint{ opacity:1; }
+
+@media (hover: none){
+  .doorHint{ opacity:1; }
+}

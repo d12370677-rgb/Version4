@@ -1,0 +1,4 @@
+html,body{height:100%;}
+body{margin:0;overflow:hidden;background:#05070f;
+font-family:system-ui,-apple-system,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;}
+button{font:inherit;}
